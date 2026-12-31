@@ -10,6 +10,7 @@ KlaSync builds on the idea behind **DSync**, which started with BSIT Block D. Wh
 
 - **Announcements and polls** for class reminders, attached files, and decisions.
 - **Class chat, group chats, and direct messages** with replies, reactions, typing indicators, and optional read receipts.
+- **Group controls** for muting, kicking, banning, and unbanning members. Group owners can disband their groups.
 - **Forums** for class discussions, questions, and anonymous text posts.
 - **Study materials** you can search, save, and organize by dragging categories into your preferred order.
 - **Shared calendar and personal to-do list** for exams, activities, and deadlines.
@@ -27,13 +28,13 @@ KlaSync builds on the idea behind **DSync**, which started with BSIT Block D. Wh
 
 ## Download
 
-**Android** · [Download the latest universal APK](https://github.com/LittleXinn/Kla-Sync/releases/latest) and sign in with your school email. If you already use KlaSync, open **Settings → Check for updates**.
+**Android** · [Download the latest Android APK](https://github.com/LittleXinn/Kla-Sync/releases/latest) and sign in with your school email. If you installed v0.36.0 or v1.0.0 build 38, install **`KlaSync-1.0.0.apk`** over your current app once. From build 39, use **Settings → Check for updates**.
 
 **iPhone, iPad, and desktop** · [Open KlaSync on the web](https://klasync.web.app) in your browser. No installation is required.
 
 ## Contributing and Feedback
 
-Found a bug or have a suggestion? Tell your class representative what happened and which device you used. Leave student IDs, class lists, private messages, and payment details out of screenshots.
+Found a bug or have a suggestion? Open **Settings → Suggestions & reports** to send feedback directly to KlaSync staff. You can follow its progress under **My submissions**. Leave student IDs, class lists, private messages, and payment details out of screenshots.
 
 ## Author
 
