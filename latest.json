@@ -1,8 +1,8 @@
 {
   "package": "com.littlexinn.klasync",
-  "version": "0.36.0",
-  "build": 37,
-  "notes": "Message a classmate from People or Chats, reopen one private conversation, and check for updates in Settings. Install this version once to receive future in-app Android updates.",
-  "apk": "https://github.com/LittleXinn/KlaSync-Releases/releases/download/v0.36.0/KlaSync-0.36.0-universal.apk",
-  "sha256": "8db4537cc880270f31a0cf438bc25b2b971c2a57c3b03fec80fc8c83e8718111"
+  "version": "1.0.0",
+  "build": 38,
+  "notes": "KlaSync 1.0.0 brings announcements, study materials, schedules, forums and private chats together for your block. Starting a direct chat restores archived conversations. Unsent messages no longer count as unread. Existing users can install this update over v0.36.0 with the same testing certificate.",
+  "apk": "https://github.com/LittleXinn/KlaSync-Releases/releases/download/v1.0.0/KlaSync-1.0.0-universal.apk",
+  "sha256": "8e96d20e5c6cd43f9a8d1232d8f38442083cb8ac288c9981a67ab942a4ec7a47"
 }
