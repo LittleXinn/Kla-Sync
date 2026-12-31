@@ -1,8 +1,8 @@
 {
   "package": "com.littlexinn.klasync",
   "version": "1.0.0",
-  "build": 39,
-  "notes": "Build 39 improves Home loading and chat sending. Find Suggestions & reports in Settings and group controls in Chat info.",
+  "build": 40,
+  "notes": "Settings now follows your icon style. Share up to six frames per block, set each frame to private or public, and manage Drive uploads from Settings.",
   "apk": "https://github.com/LittleXinn/Kla-Sync/releases/download/v1.0.0/KlaSync-1.0.0.apk",
-  "sha256": "6861ed73bf2aec6c2f7457962ed1f7e615b5e34391d72ecaa99ac6cd1c08716f"
+  "sha256": "921d45dfe06cb5e9eb2c7d42633932cd9747b07ee36562090a72a37995631e08"
 }
