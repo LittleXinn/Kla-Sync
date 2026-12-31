@@ -28,7 +28,7 @@ KlaSync builds on the idea behind **DSync**, which started with BSIT Block D. Wh
 
 ## Download
 
-**Android** · [Download the latest Android APK](https://github.com/LittleXinn/Kla-Sync/releases/latest) and sign in with your school email. If you installed v0.36.0 or v1.0.0 build 38, install **`KlaSync-1.0.0.apk`** over your current app once. From build 39, use **Settings → Check for updates**.
+**Android** · [Download the latest Android APK](https://github.com/LittleXinn/Kla-Sync/releases/latest) and sign in with your school email.
 
 **iPhone, iPad, and desktop** · [Open KlaSync on the web](https://klasync.web.app) in your browser. No installation is required.
 
