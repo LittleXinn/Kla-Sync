@@ -1,0 +1,8 @@
+{
+  "package": "com.littlexinn.klasync",
+  "version": "0.36.0",
+  "build": 37,
+  "notes": "Message a classmate from People or Chats, reopen one private conversation, and check for updates in Settings. Install this version once to receive future in-app Android updates.",
+  "apk": "https://github.com/LittleXinn/KlaSync-Releases/releases/download/v0.36.0/KlaSync-0.36.0-universal.apk",
+  "sha256": "8db4537cc880270f31a0cf438bc25b2b971c2a57c3b03fec80fc8c83e8718111"
+}
