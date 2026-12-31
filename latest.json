@@ -1,8 +1,8 @@
 {
   "package": "com.littlexinn.klasync",
   "version": "1.0.0",
-  "build": 38,
-  "notes": "KlaSync v1.0.0\n\n• Chat with classmates and share study materials.\n• Check announcements, polls, and deadlines.\n• Track attendance and class funds.",
-  "apk": "https://github.com/LittleXinn/KlaSync-Releases/releases/download/v1.0.0/KlaSync-1.0.0-universal.apk",
-  "sha256": "8e96d20e5c6cd43f9a8d1232d8f38442083cb8ac288c9981a67ab942a4ec7a47"
+  "build": 39,
+  "notes": "Build 39 improves Home loading and chat sending. Find Suggestions & reports in Settings and group controls in Chat info.",
+  "apk": "https://github.com/LittleXinn/Kla-Sync/releases/download/v1.0.0/KlaSync-1.0.0.apk",
+  "sha256": "6861ed73bf2aec6c2f7457962ed1f7e615b5e34391d72ecaa99ac6cd1c08716f"
 }
