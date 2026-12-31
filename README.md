@@ -1,17 +1,40 @@
 # KlaSync
 
-KlaSync is a class workspace for students and class representatives. Use it for announcements, learning materials, schedules and private conversations within your block.
+**KlaSync** is a class management application for students, class representatives, and officers across different schools, programs, and year levels. Each **block or section** has its own space for announcements, conversations, study materials, schedules, attendance, and class funds.
 
-[Download the latest Android release](https://github.com/LittleXinn/Kla-Sync/releases/latest) · [Open KlaSync on the web](https://klasync.web.app)
+KlaSync builds on the idea behind **DSync**, which started with BSIT Block D. Whether you’re looking for a reviewer shared last week or checking when a class contribution is due, you can find it in your section’s space.
 
-## Android
+> **Who can join?** Sign in with a verified school email ending in `.edu.ph`. KlaSync matches your email to the class list published by your representative. If your block hasn’t registered yet, ask your representative to select **Apply as class representative** on the login screen.
 
-LittleXinn distributes KlaSync directly as a universal APK. Version 1.0.0 uses the same Android testing certificate as the pilot builds. Open the latest release and download the universal APK. Keep your existing installation when updating. If Android reports a signature mismatch, contact the developer before uninstalling.
+## Key Features
 
-Starting with version 0.36.0, KlaSync can check for new releases in **Settings → Check for updates**. Choose **Update now** and follow Android’s prompts. Updates require your confirmation.
+- **Announcements and polls** for class reminders, attached files, and decisions.
+- **Class chat, group chats, and direct messages** with replies, reactions, typing indicators, and optional read receipts.
+- **Forums** for class discussions, questions, and anonymous text posts.
+- **Study materials** you can search, save, and organize by dragging categories into your preferred order.
+- **Shared calendar and personal to-do list** for exams, activities, and deadlines.
+- **Class funds** with individual payment records, receipts, and expense tracking.
+- **Attendance tracking** with QR scanning, manual entry, and CSV export.
+- **Class management** with Excel or CSV class lists, custom officer roles, and permissions for each tool.
+- **Personalization** with profile banners and frames, app themes, and separate conversation themes.
 
-## iPhone, iPad and desktop
+## Built With
 
-Use the web app. If you already have it open, use **Settings → Check for updates** to reload a newer version.
+- [Flutter](https://flutter.dev/) for Android and web
+- [Firebase](https://firebase.google.com/) for Authentication, Cloud Firestore, Cloud Messaging, and Hosting
+- Google Drive for file and image uploads
+- Google Apps Script for class administration and notifications
 
-This repository contains Android release files, notes and the public update manifest. Please keep class lists, student details and account information private.
+## Download
+
+**Android** · [Download the latest universal APK](https://github.com/LittleXinn/Kla-Sync/releases/latest) and sign in with your school email. If you already use KlaSync, open **Settings → Check for updates**.
+
+**iPhone, iPad, and desktop** · [Open KlaSync on the web](https://klasync.web.app) in your browser. No installation is required.
+
+## Contributing and Feedback
+
+Found a bug or have a suggestion? Tell your class representative what happened and which device you used. Leave student IDs, class lists, private messages, and payment details out of screenshots.
+
+## Author
+
+Developed by **DeiNiel**, a BSIT student at Pamantasan ng Lungsod ng Pasig.
